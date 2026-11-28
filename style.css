@@ -69,6 +69,7 @@ button {
   color: #ffffff;
   border: none;
   border-radius: 6px;
+  width: 280px;
 }
 
 .imglol {
@@ -95,5 +96,33 @@ button {
 }
 
 .hero-text {
-    flex: 1 1 280px; /* Holds your headings, text, audio player, and buttons */
+    flex: 1 1 280px; 
 }
+
+.robot {
+    display: block;
+    box-sizing: border-box;
+    width: auto;
+    height: auto;
+    max-width: min(100%, 600px);
+    max-height: none;
+    object-fit: initial;
+    flex: none;
+    border: 10px solid #000000;
+    margin-left: auto;
+    margin-right: 0;
+} 
+
+.center {
+    text-align: center;
+}
+
+a:hover{
+    color: rgb(255, 60, 0);
+}
+
+button:hover{
+    background-color: rgb(255, 60, 0);
+}
+
+    

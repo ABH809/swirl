@@ -125,4 +125,14 @@ button:hover{
     background-color: rgb(255, 60, 0);
 }
 
-    
+@media (max-width: 600px) {
+    #navbar {
+        padding: 0.75rem 1rem;
+        gap: 10px;
+        font-size: 16px;
+    }
+
+    #logo {
+        width: 50px;
+    }
+}

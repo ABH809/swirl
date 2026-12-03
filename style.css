@@ -113,10 +113,6 @@ button {
     margin-right: 0;
 } 
 
-.center {
-    text-align: center;
-}
-
 a:hover{
     color: rgb(255, 60, 0);
 }
